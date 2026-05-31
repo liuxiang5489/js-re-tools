@@ -1,0 +1,22 @@
+{
+  "name": "js-deobfuscator",
+  "version": "1.0.0",
+  "description": "JavaScript Obfuscator.io deobfuscation tool",
+  "main": "src/index.js",
+  "bin": {
+    "js-deob": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/passes/*.test.js"
+  },
+  "dependencies": {
+    "@babel/generator": "^7.26.0",
+    "@babel/parser": "^7.26.0",
+    "@babel/traverse": "^7.26.0",
+    "@babel/types": "^7.26.0",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {},
+  "keywords": ["deobfuscator", "javascript", "obfuscator.io"],
+  "license": "MIT"
+}

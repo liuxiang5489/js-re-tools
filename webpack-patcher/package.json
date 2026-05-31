@@ -1,0 +1,21 @@
+{
+  "name": "webpack-patcher",
+  "version": "1.0.0",
+  "description": "Webpack module extraction tool for JavaScript reverse engineering",
+  "main": "src/index.js",
+  "bin": {
+    "webpack-patcher": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@babel/generator": "^7.26.0",
+    "@babel/parser": "^7.26.0",
+    "@babel/traverse": "^7.26.0",
+    "@babel/types": "^7.26.0",
+    "commander": "^12.1.0"
+  },
+  "keywords": ["webpack", "bundle", "extract", "reverse-engineering", "deobfuscation"],
+  "license": "MIT"
+}
